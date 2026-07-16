@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CuriosityLab AI</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+  <header>
+    
+    <h1>🌍 CuriosityLab AI</h1>
+    <p>Don't just memorize. Understand everything.</p>
+  </header>
+
+  <main>
+    <!-- Search / Question Box -->
+    <div class="search-section">
+      <input type="text" id="user-question" placeholder="Ask a geography question... (e.g., How are mountains made?)">
+      <button id="ask-btn">Explore</button>
+    </div>
+
+    <!-- Results Workspace -->
+    <div class="results-grid">
+      <!-- Left Side: Simple Explanation -->
+      <div class="card text-card">
+        <h3>💡 The Explanation</h3>
+        <p id="explanation-text">Your easy-to-understand explanation will appear here when you ask a question...</p>
+      </div>
+
+      <!-- Right Side: Visuals & Animations -->
+      <div class="card visual-card">
+        <h3>🎬 Animations & Diagrams</h3>
+        <div id="visual-container" class="placeholder-visual">
+  <lottie-player
+      src="https://assets10.lottiefiles.com/packages/lf20_jcikwtux.json"
+      background="transparent"
+      speed="1"
+      style="width:250px;height:250px;"
+      loop
+      autoplay>
+  </lottie-player>
+</div>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
